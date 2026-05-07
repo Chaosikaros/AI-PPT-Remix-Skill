@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PPT Remix"
+  short_description: "Semantic PPT remix workflow"
+  default_prompt: "Remake this existing PPT from source slides and script by grouping related slides, building semantic reference boards, generating consistent AI slide images, preserving important screenshots, text, and case-study evidence, and rebuilding the deck."
